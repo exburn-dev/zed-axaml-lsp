@@ -1,0 +1,10 @@
+id = "axaml-lsp"
+name = "AXAML Language Server (axsg-lsp)"
+version = "0.1.0"
+schema_version = 1
+authors = ["Your Name <you@example.com>"]
+description = "Attaches axsg-lsp (XamlToCSharpGenerator) to XML/AXAML files"
+
+[language_servers.axsg-lsp]
+name = "axsg-lsp"
+languages = ["XML"]
