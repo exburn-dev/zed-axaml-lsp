@@ -1,12 +1,11 @@
 
+
 # Zed Axaml Support
 
-**Adds Avalonia UI xaml support**
+> *Adds Avalonia UI xaml support*
 
----
-
-> Requires:
-> - axsg-lsp to be installed:
+Requires:
+- **axsg-lsp** to be installed:
   `dotnet tool install --global XamlToCSharpGenerator.LanguageServer.Tool --version x.y.z`
 
 For some reason, Zed doesn't allows to add custom lsp's via settings.json or anything else.
